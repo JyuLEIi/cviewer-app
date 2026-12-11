@@ -1,0 +1,24 @@
+{
+  "time_shifting": 7,
+  "info_cols_num": 9,
+  "xlsx_name": "metadata.xlsx",
+  "sheet_name": "metadata",
+  "language": "English",
+  "project_path": "",
+  "csv_path": "",
+  "csp": {
+    "test_range": [
+      18,
+      32
+    ],
+    "interval": 0.1,
+    "threshold": 0.01
+  },
+  "double_plot": {
+    "bin_length": 6
+  },
+  "multi_mode": {
+    "show_cycle": 1,
+    "default_status": 0
+  }
+}

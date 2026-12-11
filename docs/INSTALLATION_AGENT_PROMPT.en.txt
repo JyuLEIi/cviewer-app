@@ -1,0 +1,18 @@
+Please configure and verify CViewer on Windows.
+
+Project directory: <replace with the absolute path to CViewer>
+Existing Conda installation path, if known: <optional>
+
+Requirements:
+1. Inspect conda, existing environments, and the project directory first. Do not
+   delete or overwrite any existing environment.
+2. Prefer an existing environment named cviewer, or create one with Python 3.12.
+3. Activate the environment, install dependencies from requirements.txt, and run
+   pip check.
+4. From the CViewer root, run python src/cviewer.py and confirm that the GUI starts.
+5. Use examples as the test project. Confirm Txt name, Region group pagination,
+   the right-click menu, and Adjust cycle.
+6. Run the unit tests and tests/smoke_gui.py --offscreen.
+7. Do not modify raw data and do not run git init, commit, or push.
+8. Explain each command before running it. On failure, report the exact error and
+   relevant environment information.

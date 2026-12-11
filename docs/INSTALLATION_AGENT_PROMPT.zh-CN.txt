@@ -1,0 +1,15 @@
+请帮我在 Windows 上配置并验证 CViewer。
+
+项目目录：<替换为 CViewer 的绝对路径>
+已有 Conda 安装路径（如果知道）：<可选>
+
+要求：
+1. 先检查 conda、现有环境和项目目录，不要删除或覆盖任何已有环境；
+2. 优先使用或创建名为 cviewer 的 Python 3.12 Conda 环境；
+3. 激活环境后从项目 requirements.txt 安装依赖，并运行 pip check；
+4. 从 CViewer 根目录运行 python src/cviewer.py，确认 GUI 能启动；
+5. 使用 examples 作为测试项目，确认 Txt name、Region group 分页、右键菜单
+   和 Adjust cycle 可打开；
+6. 运行项目单元测试和 tests/smoke_gui.py --offscreen；
+7. 不修改原始数据，不执行 git init、commit 或 push；
+8. 每一步先说明命令目的，失败时给出实际错误和环境信息。

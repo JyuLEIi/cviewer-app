@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1810 610" role="img" aria-labelledby="title desc">
+  <title id="title">CViewer workflow</title>
+  <desc id="desc">Open a DAM project, annotate traces in CViewer, save cycledata.csv, and continue with task-specific data processing outside the GUI repository.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#455d73"/>
+    </marker>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#183249" flood-opacity=".12"/>
+    </filter>
+  </defs>
+
+  <rect x="0" y="0" width="1810" height="610" rx="28" fill="#f5f3ed"/>
+  <text x="65" y="55" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="31" font-weight="700" fill="#17243a">CViewer workflow</text>
+  <text x="65" y="87" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="15" fill="#66778b">Annotation is performed in CViewer. Final ML dataset construction remains task-specific.</text>
+
+  <rect id="repo-boundary" x="35" y="118" width="1740" height="425" rx="24" fill="none" stroke="#9fb2c4" stroke-width="2" stroke-dasharray="10 8"/>
+  <text x="62" y="146" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#6a7f93">INCLUDED IN THIS REPOSITORY</text>
+
+  <g data-card="dam-inputs" data-contained="true">
+    <rect data-card-bg="true" x="65" y="175" width="380" height="325" rx="20" fill="#ffffff" stroke="#d8e0e7" filter="url(#shadow)"/>
+    <circle cx="95" cy="209" r="15" fill="#17243a"/>
+    <text x="95" y="215" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#ffffff">1</text>
+    <text x="122" y="216" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="19" font-weight="700" fill="#17243a">OPEN A DATA FOLDER</text>
+    <text x="90" y="252" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="15" font-weight="700" fill="#344a60">File &gt; Open project</text>
+    <text x="90" y="281" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="14" fill="#64758a">Select one project folder:</text>
+    <text x="108" y="310" font-family="Cascadia Code, Consolas, monospace" font-size="14" fill="#30465d">Monitor*.txt</text>
+    <text x="108" y="338" font-family="Cascadia Code, Consolas, monospace" font-size="14" fill="#30465d">metadata.xlsx</text>
+    <text x="90" y="378" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="14" fill="#64758a">Workbook and sheet names:</text>
+    <text x="90" y="406" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="14" font-weight="700" fill="#1677c8">File &gt; Project setup</text>
+    <text x="90" y="450" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="13" fill="#7b8999">Region IDs restart inside each Monitor.</text>
+  </g>
+
+  <g data-card="gui" data-contained="true">
+    <rect data-card-bg="true" x="475" y="175" width="380" height="325" rx="20" fill="#e9f4ff" stroke="#9fc9e9" filter="url(#shadow)"/>
+    <circle cx="505" cy="209" r="15" fill="#1677c8"/>
+    <text x="505" y="215" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#ffffff">2</text>
+    <text x="532" y="216" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="20" font-weight="700" fill="#135d90">ANNOTATE DATA</text>
+    <text x="500" y="252" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="14" fill="#46677e">Review periodogram and activity plots.</text>
+    <text x="500" y="282" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="14" fill="#46677e">Right-click the plot widget:</text>
+    <text x="520" y="311" font-family="Cascadia Code, Consolas, monospace" font-size="14" fill="#135d90">Detailed info</text>
+    <text x="520" y="339" font-family="Cascadia Code, Consolas, monospace" font-size="14" fill="#135d90">Adjust cycle</text>
+    <text x="500" y="379" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="14" fill="#46677e">Record:</text>
+    <text x="520" y="407" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="14" fill="#46677e">Yes / No / Unknown</text>
+    <text x="520" y="435" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="14" fill="#46677e">cycle and Segment labels</text>
+    <text x="500" y="475" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="13" fill="#6c879a">Use double plot and label highlight.</text>
+  </g>
+
+  <g data-card="csv" data-contained="true">
+    <rect data-card-bg="true" x="885" y="175" width="380" height="325" rx="20" fill="#e8f7f1" stroke="#9fd8c7" filter="url(#shadow)"/>
+    <circle cx="915" cy="209" r="15" fill="#16876d"/>
+    <text x="915" y="215" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#ffffff">3</text>
+    <text x="942" y="216" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="20" font-weight="700" fill="#106b57">SAVE RESULTS</text>
+    <text x="910" y="252" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="15" font-weight="700" fill="#416c62">File &gt; Save</text>
+    <text x="910" y="281" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="14" fill="#416c62">Default location: project folder</text>
+    <text x="910" y="316" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="15" font-weight="700" fill="#416c62">File &gt; Save as</text>
+    <text x="910" y="345" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="14" fill="#416c62">Choose a custom location</text>
+    <text x="910" y="390" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="14" fill="#416c62">Recommended:</text>
+    <text x="910" y="418" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="14" fill="#416c62">keep the CSV beside raw data</text>
+    <text x="910" y="463" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="13" fill="#68827a">Helps keep labeled projects portable.</text>
+  </g>
+
+  <g data-card="pipeline" data-contained="true">
+    <rect data-card-bg="true" x="1295" y="175" width="380" height="325" rx="20" fill="#fff4d8" stroke="#e4c67e" filter="url(#shadow)"/>
+    <circle cx="1325" cy="209" r="15" fill="#b26b00"/>
+    <text x="1325" y="215" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#ffffff">4</text>
+    <text x="1352" y="216" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="18" font-weight="700" fill="#8a5c0b">DEMO: MERGE DATA + LABELS</text>
+    <text x="1320" y="252" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="14" font-weight="700" fill="#75663f">Bundled demo tools:</text>
+    <text x="1338" y="280" font-family="Cascadia Code, Consolas, monospace" font-size="13" fill="#75663f">collect_sequences.py</text>
+    <text x="1338" y="307" font-family="Cascadia Code, Consolas, monospace" font-size="13" fill="#75663f">preview_sequences.py</text>
+    <text x="1320" y="341" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="14" fill="#75663f">Demo list / pkl binding and</text>
+    <text x="1320" y="368" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="14" fill="#75663f">simple visual preview.</text>
+    <rect x="1320" y="390" width="330" height="82" rx="12" fill="#fffaf0" stroke="#d8bc78" stroke-dasharray="7 6"/>
+    <text x="1338" y="415" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#8a5c0b">NOT INCLUDED</text>
+    <text x="1338" y="439" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="13" fill="#8a7956">Full label-binding pipeline, final</text>
+    <text x="1338" y="459" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="13" fill="#8a7956">dataset format and tf.data conversion</text>
+  </g>
+
+  <line x1="445" y1="337" x2="464" y2="337" stroke="#455d73" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="855" y1="337" x2="874" y2="337" stroke="#455d73" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="1265" y1="337" x2="1284" y2="337" stroke="#455d73" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <rect x="65" y="555" width="1610" height="34" rx="10" fill="#17243a"/>
+  <text x="84" y="577" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="13" fill="#e6edf5">CViewer ends at the transparent annotation table. The final dataset contract is not defined by this GUI.</text>
+</svg>
+
